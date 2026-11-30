@@ -5,7 +5,7 @@
 NMGeneralizedPolynomialCategory(R, VarSet)
 ==========================================
 
-:viewcode:`jnpoly.spad line 19 <jnpoly.spad#L19>` :editcode:`[edit on github] <jnpoly.spad#L19>`
+:viewcode:`jnpoly.spad line 20 <jnpoly.spad#L20>` :editcode:`[edit on github] <jnpoly.spad#L20>`
 
 * R: \ :ref:`NMRing <l4e4d52696e67>`\ 
 
@@ -109,7 +109,7 @@ Category for generalized Nemo polynomials (such as Puiseux and universal Laurent
 
 .. _l4e4d47656e6572616c697a6564506f6c796e6f6d69616c43617465676f7279-636f65726365:
 
-\ :ref:`coerce <l416c6765627261-636f65726365>`\ \: % -> % 
+\ :ref:`coerce <l416c6765627261-636f65726365>`\ \: % -> % if R has \ :ref:`CommutativeRing <l436f6d6d7574617469766552696e67>`\ 
   from \ :ref:`Algebra <l416c6765627261>`\  %
 
 
@@ -125,8 +125,8 @@ Category for generalized Nemo polynomials (such as Puiseux and universal Laurent
   from \ :ref:`NonAssociativeRing <l4e6f6e4173736f6369617469766552696e67>`\ 
 
 
-\ :ref:`coerce <l436f65726369626c6546726f6d-636f65726365>`\ \: R -> % 
-  from \ :ref:`CoercibleFrom <l436f65726369626c6546726f6d>`\  R
+\ :ref:`coerce <l416c6765627261-636f65726365>`\ \: R -> % 
+  from \ :ref:`Algebra <l416c6765627261>`\  R
 
 .. _l4e4d47656e6572616c697a6564506f6c796e6f6d69616c43617465676f7279-636f6d6d757461746f72:
 
@@ -273,6 +273,11 @@ Category for generalized Nemo polynomials (such as Puiseux and universal Laurent
 \ :ref:`jlObject <l4a4c4f626a65637454797065-6a6c4f626a656374>`\ \: () -> \ :ref:`String <l537472696e67>`\  
   from \ :ref:`JLObjectType <l4a4c4f626a65637454797065>`\ 
 
+.. _l4e4d47656e6572616c697a6564506f6c796e6f6d69616c43617465676f7279-6a6c5072696e74:
+
+\ :ref:`jlPrint <l4a4c4f626a65637454797065-6a6c5072696e74>`\ \: % -> \ :ref:`Void <l566f6964>`\  
+  from \ :ref:`JLObjectType <l4a4c4f626a65637454797065>`\ 
+
 .. _l4e4d47656e6572616c697a6564506f6c796e6f6d69616c43617465676f7279-6a6c50726f70657274794e616d6573:
 
 \ :ref:`jlPropertyNames <l4a4c4f626a65637454797065-6a6c50726f70657274794e616d6573>`\ \: % -> \ :ref:`JLObject <l4a4c4f626a656374>`\  
@@ -344,8 +349,8 @@ Category for generalized Nemo polynomials (such as Puiseux and universal Laurent
 
 .. _l4e4d47656e6572616c697a6564506f6c796e6f6d69616c43617465676f7279-706c656e617279506f776572:
 
-\ :ref:`plenaryPower <l4e6f6e4173736f63696174697665416c6765627261-706c656e617279506f776572>`\ \: (%, \ :ref:`PositiveInteger <l506f736974697665496e7465676572>`\ ) -> % 
-  from \ :ref:`NonAssociativeAlgebra <l4e6f6e4173736f63696174697665416c6765627261>`\  %
+\ :ref:`plenaryPower <l4e6f6e4173736f63696174697665416c6765627261-706c656e617279506f776572>`\ \: (%, \ :ref:`PositiveInteger <l506f736974697665496e7465676572>`\ ) -> % if R has \ :ref:`CommutativeRing <l436f6d6d7574617469766552696e67>`\ 
+  from \ :ref:`NonAssociativeAlgebra <l4e6f6e4173736f63696174697665416c6765627261>`\  R
 
 .. _l4e4d47656e6572616c697a6564506f6c796e6f6d69616c43617465676f7279-7265636970:
 
@@ -408,7 +413,7 @@ Category for generalized Nemo polynomials (such as Puiseux and universal Laurent
 
 \ :ref:`AbelianSemiGroup <l4162656c69616e53656d6947726f7570>`\  
 
-\ :ref:`Algebra <l416c6765627261>`\  % 
+\ :ref:`Algebra <l416c6765627261>`\  % if R has \ :ref:`CommutativeRing <l436f6d6d7574617469766552696e67>`\ 
 
 \ :ref:`Algebra <l416c6765627261>`\  R if R has \ :ref:`CommutativeRing <l436f6d6d7574617469766552696e67>`\ 
 
@@ -426,9 +431,9 @@ Category for generalized Nemo polynomials (such as Puiseux and universal Laurent
 
 \ :ref:`CoercibleTo <l436f65726369626c65546f>`\  \ :ref:`OutputForm <l4f7574707574466f726d>`\  
 
-\ :ref:`CommutativeRing <l436f6d6d7574617469766552696e67>`\  
+\ :ref:`CommutativeRing <l436f6d6d7574617469766552696e67>`\  if R has \ :ref:`CommutativeRing <l436f6d6d7574617469766552696e67>`\ 
 
-\ :ref:`CommutativeStar <l436f6d6d7574617469766553746172>`\  
+\ :ref:`CommutativeStar <l436f6d6d7574617469766553746172>`\  if R has \ :ref:`CommutativeRing <l436f6d6d7574617469766552696e67>`\ 
 
 \ :ref:`ConvertibleTo <l436f6e7665727469626c65546f>`\  \ :ref:`String <l537472696e67>`\  
 
@@ -448,19 +453,19 @@ Category for generalized Nemo polynomials (such as Puiseux and universal Laurent
 
 \ :ref:`MagmaWithUnit <l4d61676d6157697468556e6974>`\  
 
-\ :ref:`Module <l4d6f64756c65>`\  % 
+\ :ref:`Module <l4d6f64756c65>`\  % if R has \ :ref:`CommutativeRing <l436f6d6d7574617469766552696e67>`\ 
 
 \ :ref:`Module <l4d6f64756c65>`\  R if R has \ :ref:`CommutativeRing <l436f6d6d7574617469766552696e67>`\ 
 
 \ :ref:`Monoid <l4d6f6e6f6964>`\  
 
-\ :ref:`NMCommutativeRing <l4e4d436f6d6d7574617469766552696e67>`\  
+\ :ref:`NMCommutativeRing <l4e4d436f6d6d7574617469766552696e67>`\  if R has \ :ref:`CommutativeRing <l436f6d6d7574617469766552696e67>`\ 
 
 \ :ref:`NMRing <l4e4d52696e67>`\  
 
 \ :ref:`NMType <l4e4d54797065>`\  
 
-\ :ref:`NonAssociativeAlgebra <l4e6f6e4173736f63696174697665416c6765627261>`\  % 
+\ :ref:`NonAssociativeAlgebra <l4e6f6e4173736f63696174697665416c6765627261>`\  % if R has \ :ref:`CommutativeRing <l436f6d6d7574617469766552696e67>`\ 
 
 \ :ref:`NonAssociativeAlgebra <l4e6f6e4173736f63696174697665416c6765627261>`\  R if R has \ :ref:`CommutativeRing <l436f6d6d7574617469766552696e67>`\ 
 
@@ -494,7 +499,7 @@ Category for generalized Nemo polynomials (such as Puiseux and universal Laurent
 
 \ :ref:`SetWithZero <l536574576974685a65726f>`\  
 
-\ :ref:`TwoSidedRecip <l54776f53696465645265636970>`\  
+\ :ref:`TwoSidedRecip <l54776f53696465645265636970>`\  if R has \ :ref:`CommutativeRing <l436f6d6d7574617469766552696e67>`\ 
 
 \ :ref:`unitsKnown <l756e6974734b6e6f776e>`\  
 

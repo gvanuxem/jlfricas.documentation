@@ -50,7 +50,7 @@
             
   <section id="innernmpolynomial-r-ordering">
 <span id="l496e6e65724e4d506f6c796e6f6d69616c"></span><span id="index-0"></span><h1>InnerNMPolynomial(R, Ordering)<a class="headerlink" href="#innernmpolynomial-r-ordering" title="Link to this heading">¶</a></h1>
-<p><a class="extlink-viewcode reference external" href="https://github.com/gvanuxem/jlfricas/blob/master/src/algebra/jnpoly.spad#L643">jnpoly.spad line 643</a> <a class="extlink-editcode reference external" href="https://github.com/gvanuxem/jlfricas/edit/master/src/algebra/jnpoly.spad#L643">[edit on github]</a></p>
+<p><a class="extlink-viewcode reference external" href="https://github.com/gvanuxem/jlfricas/blob/master/src/algebra/jnpoly.spad#L636">jnpoly.spad line 636</a> <a class="extlink-editcode reference external" href="https://github.com/gvanuxem/jlfricas/edit/master/src/algebra/jnpoly.spad#L636">[edit on github]</a></p>
 <ul class="simple">
 <li><p>R: <a class="reference internal" href="NMRing.html#l4e4d52696e67"><span class="std std-ref">NMRing</span></a></p></li>
 <li><p>Ordering: <a class="reference internal" href="JLSymbol.html#l4a4c53796d626f6c"><span class="std std-ref">JLSymbol</span></a></p></li>
@@ -426,12 +426,20 @@
 <dt><a class="reference internal" href="JLObjectType.html#l4a4c4f626a65637454797065-6a6c4e616d6573"><span class="std std-ref">jlNames</span></a>: % -&gt; <a class="reference internal" href="JLObject.html#l4a4c4f626a656374"><span class="std std-ref">JLObject</span></a></dt><dd><p>from <a class="reference internal" href="JLObjectType.html#l4a4c4f626a65637454797065"><span class="std std-ref">JLObjectType</span></a></p>
 </dd>
 </dl>
+<span id="l496e6e65724e4d506f6c796e6f6d69616c-6a6c4e4d4f7574707574"></span><dl class="simple" id="index-14">
+<dt><span class="spadfun">jlNMOutput</span>: <a class="reference internal" href="Boolean.html#l426f6f6c65616e"><span class="std std-ref">Boolean</span></a> -&gt; <a class="reference internal" href="Boolean.html#l426f6f6c65616e"><span class="std std-ref">Boolean</span></a></dt><dd><p>Controls the output. <code class="code docutils literal notranslate"><span class="pre">false</span></code> means FriCAS “output” when possible, <code class="code docutils literal notranslate"><span class="pre">true</span></code> means default Nemo output (default is <code class="code docutils literal notranslate"><span class="pre">false</span></code>).</p>
+</dd>
+</dl>
 <dl class="simple" id="l496e6e65724e4d506f6c796e6f6d69616c-6a6c4e4d52696e67">
 <dt><a class="reference internal" href="NMRing.html#l4e4d52696e67-6a6c4e4d52696e67"><span class="std std-ref">jlNMRing</span></a>: () -&gt; <a class="reference internal" href="String.html#l537472696e67"><span class="std std-ref">String</span></a></dt><dd><p>from <a class="reference internal" href="NMRing.html#l4e4d52696e67"><span class="std std-ref">NMRing</span></a></p>
 </dd>
 </dl>
 <dl class="simple" id="l496e6e65724e4d506f6c796e6f6d69616c-6a6c4f626a656374">
 <dt><a class="reference internal" href="JLObjectType.html#l4a4c4f626a65637454797065-6a6c4f626a656374"><span class="std std-ref">jlObject</span></a>: () -&gt; <a class="reference internal" href="String.html#l537472696e67"><span class="std std-ref">String</span></a></dt><dd><p>from <a class="reference internal" href="JLObjectType.html#l4a4c4f626a65637454797065"><span class="std std-ref">JLObjectType</span></a></p>
+</dd>
+</dl>
+<dl class="simple" id="l496e6e65724e4d506f6c796e6f6d69616c-6a6c5072696e74">
+<dt><a class="reference internal" href="JLObjectType.html#l4a4c4f626a65637454797065-6a6c5072696e74"><span class="std std-ref">jlPrint</span></a>: % -&gt; <a class="reference internal" href="Void.html#l566f6964"><span class="std std-ref">Void</span></a></dt><dd><p>from <a class="reference internal" href="JLObjectType.html#l4a4c4f626a65637454797065"><span class="std std-ref">JLObjectType</span></a></p>
 </dd>
 </dl>
 <dl class="simple" id="l496e6e65724e4d506f6c796e6f6d69616c-6a6c50726f70657274794e616d6573">
@@ -494,7 +502,7 @@
 <dt><a class="reference internal" href="MagmaWithUnit.html#l4d61676d6157697468556e6974-6c6566745265636970"><span class="std std-ref">leftRecip</span></a>: % -&gt; Union(%, failed)</dt><dd><p>from <a class="reference internal" href="MagmaWithUnit.html#l4d61676d6157697468556e6974"><span class="std std-ref">MagmaWithUnit</span></a></p>
 </dd>
 </dl>
-<span id="l496e6e65724e4d506f6c796e6f6d69616c-6c656e677468"></span><dl class="simple" id="index-14">
+<span id="l496e6e65724e4d506f6c796e6f6d69616c-6c656e677468"></span><dl class="simple" id="index-15">
 <dt><span class="spadfun">length</span>: % -&gt; <a class="reference internal" href="NonNegativeInteger.html#l4e6f6e4e65676174697665496e7465676572"><span class="std std-ref">NonNegativeInteger</span></a></dt><dd><p><code class="code docutils literal notranslate"><span class="pre">length(p)</span></code> returns the number of terms of <code class="code docutils literal notranslate"><span class="pre">p</span></code>.</p>
 </dd>
 </dl>
@@ -534,7 +542,7 @@
 <dt><a class="reference internal" href="PolynomialCategory.html#l506f6c796e6f6d69616c43617465676f7279-6d6f6e6963446976696465"><span class="std std-ref">monicDivide</span></a>: (%, %, <a class="reference internal" href="Symbol.html#l53796d626f6c"><span class="std std-ref">Symbol</span></a>) -&gt; Record(quotient: %, remainder: %)</dt><dd><p>from <a class="reference internal" href="PolynomialCategory.html#l506f6c796e6f6d69616c43617465676f7279"><span class="std std-ref">PolynomialCategory</span></a>(R, <a class="reference internal" href="IndexedExponents.html#l496e64657865644578706f6e656e7473"><span class="std std-ref">IndexedExponents</span></a> <a class="reference internal" href="Symbol.html#l53796d626f6c"><span class="std std-ref">Symbol</span></a>, <a class="reference internal" href="Symbol.html#l53796d626f6c"><span class="std std-ref">Symbol</span></a>)</p>
 </dd>
 </dl>
-<span id="l496e6e65724e4d506f6c796e6f6d69616c-6d6f6e6f6d69616c3f"></span><dl class="simple" id="index-15">
+<span id="l496e6e65724e4d506f6c796e6f6d69616c-6d6f6e6f6d69616c3f"></span><dl class="simple" id="index-16">
 <dt><span class="spadfun">monomial?</span>: % -&gt; <a class="reference internal" href="Boolean.html#l426f6f6c65616e"><span class="std std-ref">Boolean</span></a></dt><dd><p><code class="code docutils literal notranslate"><span class="pre">monomial?(p)</span></code> checks whether or not <code class="code docutils literal notranslate"><span class="pre">p</span></code> is a monomial.</p>
 </dd>
 </dl>
@@ -546,11 +554,11 @@
 <dt><a class="reference internal" href="IndexedProductCategory.html#l496e646578656450726f6475637443617465676f7279-6d6f6e6f6d69616c"><span class="std std-ref">monomial</span></a>: (R, <a class="reference internal" href="IndexedExponents.html#l496e64657865644578706f6e656e7473"><span class="std std-ref">IndexedExponents</span></a> <a class="reference internal" href="Symbol.html#l53796d626f6c"><span class="std std-ref">Symbol</span></a>) -&gt; %</dt><dd><p>from <a class="reference internal" href="IndexedProductCategory.html#l496e646578656450726f6475637443617465676f7279"><span class="std std-ref">IndexedProductCategory</span></a>(R, <a class="reference internal" href="IndexedExponents.html#l496e64657865644578706f6e656e7473"><span class="std std-ref">IndexedExponents</span></a> <a class="reference internal" href="Symbol.html#l53796d626f6c"><span class="std std-ref">Symbol</span></a>)</p>
 </dd>
 </dl>
-<span id="l496e6e65724e4d506f6c796e6f6d69616c-6d6f6e6f6d69616c5265637572736976653f"></span><dl class="simple" id="index-16">
+<span id="l496e6e65724e4d506f6c796e6f6d69616c-6d6f6e6f6d69616c5265637572736976653f"></span><dl class="simple" id="index-17">
 <dt><span class="spadfun">monomialRecursive?</span>: % -&gt; <a class="reference internal" href="Boolean.html#l426f6f6c65616e"><span class="std std-ref">Boolean</span></a></dt><dd><p><code class="code docutils literal notranslate"><span class="pre">monomialRecursive?(p)</span></code> checks whether or not <code class="code docutils literal notranslate"><span class="pre">p</span></code> is monomial recursively (all scalar types).</p>
 </dd>
 </dl>
-<span id="l496e6e65724e4d506f6c796e6f6d69616c-6d6f6e6f6d69616c73"></span><dl class="simple" id="index-17">
+<span id="l496e6e65724e4d506f6c796e6f6d69616c-6d6f6e6f6d69616c73"></span><dl class="simple" id="index-18">
 <dt><span class="spadfun">monomials</span>: % -&gt; <a class="reference internal" href="JLVector.html#l4a4c566563746f72"><span class="std std-ref">JLVector</span></a> %</dt><dd><p><code class="code docutils literal notranslate"><span class="pre">monomials(p)</span></code> returns the list of non-zero monomials of <code class="code docutils literal notranslate"><span class="pre">p</span></code> including its coefficients.</p>
 </dd>
 <dt><a class="reference internal" href="MaybeSkewPolynomialCategory.html#l4d61796265536b6577506f6c796e6f6d69616c43617465676f7279-6d6f6e6f6d69616c73"><span class="std std-ref">monomials</span></a>: % -&gt; <a class="reference internal" href="List.html#l4c697374"><span class="std std-ref">List</span></a> %</dt><dd><p>from <a class="reference internal" href="MaybeSkewPolynomialCategory.html#l4d61796265536b6577506f6c796e6f6d69616c43617465676f7279"><span class="std std-ref">MaybeSkewPolynomialCategory</span></a>(R, <a class="reference internal" href="IndexedExponents.html#l496e64657865644578706f6e656e7473"><span class="std std-ref">IndexedExponents</span></a> <a class="reference internal" href="Symbol.html#l53796d626f6c"><span class="std std-ref">Symbol</span></a>, <a class="reference internal" href="Symbol.html#l53796d626f6c"><span class="std std-ref">Symbol</span></a>)</p>
@@ -564,10 +572,6 @@
 </dl>
 <dl class="simple" id="l496e6e65724e4d506f6c796e6f6d69616c-6d757461626c653f">
 <dt><a class="reference internal" href="JLObjectType.html#l4a4c4f626a65637454797065-6d757461626c653f"><span class="std std-ref">mutable?</span></a>: % -&gt; <a class="reference internal" href="Boolean.html#l426f6f6c65616e"><span class="std std-ref">Boolean</span></a></dt><dd><p>from <a class="reference internal" href="JLObjectType.html#l4a4c4f626a65637454797065"><span class="std std-ref">JLObjectType</span></a></p>
-</dd>
-</dl>
-<span id="l496e6e65724e4d506f6c796e6f6d69616c-6e656d6f505072696e74"></span><dl class="simple" id="index-18">
-<dt><span class="spadfun">nemoPPrint</span>: <a class="reference internal" href="Boolean.html#l426f6f6c65616e"><span class="std std-ref">Boolean</span></a> -&gt; <a class="reference internal" href="Boolean.html#l426f6f6c65616e"><span class="std std-ref">Boolean</span></a></dt><dd><p><code class="code docutils literal notranslate"><span class="pre">nemoPPrint(bool)</span></code> set the output mode. If set to <code class="code docutils literal notranslate"><span class="pre">false</span></code> (default), use the FriCAS output mode if possible. Otherwise use the Nemo one.</p>
 </dd>
 </dl>
 <dl class="simple" id="l496e6e65724e4d506f6c796e6f6d69616c-6e6f7468696e673f">
@@ -731,7 +735,7 @@
 </dd>
 </dl>
 <dl class="simple" id="l496e6e65724e4d506f6c796e6f6d69616c-756e69743f">
-<dt><a class="reference internal" href="NMRing.html#l4e4d52696e67-756e69743f"><span class="std std-ref">unit?</span></a>: % -&gt; <a class="reference internal" href="Boolean.html#l426f6f6c65616e"><span class="std std-ref">Boolean</span></a></dt><dd><p>from <a class="reference internal" href="NMRing.html#l4e4d52696e67"><span class="std std-ref">NMRing</span></a></p>
+<dt><a class="reference internal" href="EntireRing.html#l456e7469726552696e67-756e69743f"><span class="std std-ref">unit?</span></a>: % -&gt; <a class="reference internal" href="Boolean.html#l426f6f6c65616e"><span class="std std-ref">Boolean</span></a></dt><dd><p>from <a class="reference internal" href="EntireRing.html#l456e7469726552696e67"><span class="std std-ref">EntireRing</span></a></p>
 </dd>
 </dl>
 <dl class="simple" id="l496e6e65724e4d506f6c796e6f6d69616c-756e697443616e6f6e6963616c">
